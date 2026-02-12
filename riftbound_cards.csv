@@ -1,0 +1,862 @@
+﻿Nome da carta,Energia,Custo Power,Domínio,Might,Tipo,Texto da carta
+"Vi, Destructive",2,1,Fury,3,Unknown,(I can move from battlefield to battlefield.)Recycle 1 from your trash: Give me +1this turn.
+"Caitlyn, Patrolling",3,1,Calm,3,Unknown,I must be assigned combat damage last.: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield.
+"Heimerdinger, Inventor",3,1,Mind,3,Unknown,"I have allabilities of all friendly legends, units and gear."
+"Warwick, Hunter",6,1,Body,5,Unknown,"I enter ready.
+When I attack, kill all damaged enemy units here."
+"Jinx, Rebel",5,1,Chaos,5,Unknown,"When you discard one or more cards, ready me and give me +1this turn."
+"Viktor, Leader",4,1,Order,4,Unknown,"When another non-Recruit unit you control dies, play a 1Recruit unit token into your base."
+Blazing Scorcher,5,0,Fury,5,Unit,(You may payas an additional cost to have me enter ready.)
+Brazen Buccaneer,6,0,Fury,5,Unit,"As you play me, you may discard a card as an additional cost. If you do, reduce my cost by."
+Chemtech Enforcer,2,0,Fury,2,Unit,"(+2while I'm an attacker.)When you play me, discard 1."
+Cleave,1,0,Fury,0,Spell,(Play on your turn or in showdowns.)Give a unitthis turn.(+3while it's an attacker.)
+Disintegrate,4,0,Fury,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play on your turn or in showdowns.)Deal 3 to a unit at a battlefield. If this kills it, do this: draw 1."
+Flame Chompers,3,0,Fury,3,Unit,"When you discard me, you may payto play me."
+Fury Rune,0,0,Fury,0,Unknown,-
+Fury Rune,0,0,Fury,0,Unknown,-
+Get Excited!,2,1,Fury,0,Spell,(Play on your turn or in showdowns.)Discard 1. Deal its Energy cost as damage to a unit at a battlefield.(Ignore its Power cost.)
+Hextech Ray,1,1,Fury,0,Spell,(Play on your turn or in showdowns.)Deal 3 damage to a unit at a battlefield.
+Legion Rearguard,2,0,Fury,2,Unit,(You may payas an additional cost to have me enter ready.)
+Magma Wurm,8,1,Fury,8,Unit,Other friendly units enter ready.
+Noxus Hopeful,4,0,Fury,4,Unit,I costless.(Get the effect if you've played another card this turn.)
+Pouty Poro,2,0,Fury,2,Unit,(Opponents must pay [power] to choose me with an ability or spell)
+Sky Splitter,8,1,Fury,0,Spell,"(Play on your turn or in showdowns.)This spell's Energy cost is reduced by the highest Might among units you control. 
+Deal 5 to a unit at a battlefield."
+Captain Farron,4,1,Fury,5,Unit,Other friendly units here have(+1while they're attackers.)
+Dangerous Duo,3,0,Fury,3,Unit,"- When you play me, give a unit +2this turn.(Get the effect if you've played another card this turn.)"
+Iron Ballista,3,0,Fury,0,Gear,This enters exhausted.: Deal 2 to a unit at a battlefield.
+Noxus Saboteur,3,0,Fury,3,Unit,Your opponents'cards can't be revealed here.
+Raging Soul,4,0,Fury,4,Unit,"If you've discarded a card this turn, I haveand.(+1while I'm an attacker. I can move from battlefield to battlefield)"
+Scrapyard Champion,5,1,Fury,5,Unit,"When you play me, discard 2, then draw 2.(Get the effect if you've played another card this turn.)"
+Sun Disc,2,1,Fury,0,Gear,:- The next unit you play this turn enters ready.(Get the effect if you've played another card this turn.)
+Thermo Beam,5,2,Fury,0,Spell,(Play on your turn or in showdowns)Kill all gear.
+Unlicensed Armory,2,0,Fury,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Discard 1,: Choose a friendly unit. The next time it would
+die this turn, you may payto heal it, exhaust it, and
+recall it instead.(Send it to base. This isn't a move.)"
+Void Seeker,3,1,Fury,0,Spell,(Play on your turn or in showdowns.)Deal 4 to a unit at a battlefield. Draw 1.
+Blind Fury,4,2,Fury,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play on your turn or in showdowns.)Each opponent reveals the top card of their Main Deck.
+Choose one and banish it, then play it, ignoring its cost.
+Then recycle the rest."
+Brynhir Thundersong,6,0,Fury,5,Unit,"When you play me, opponents can't play cards this turn."
+"Darius, Trifarian",5,1,Fury,5,Unknown,"When you play your second card in a turn, give me +2this turn and ready me."
+"Darius, Trifarian",5,1,Fury,5,Unknown,"When you play your second card in a turn, give me +2this turn and ready me."
+"Draven, Showboat",5,1,Fury,3,Unknown,My might is increased by your points.
+Falling Star,2,2,Fury,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Deal 3 to a unit.
+Deal 3 to a unit."
+"Jinx, Demolitionist",3,1,Fury,4,Unknown,"(You may payas an additional cost to have me enter ready.)(+2while I'm an attacker.)When you play me, discard 2."
+"Jinx, Demolitionist",3,1,Fury,4,Unknown,"(You may payas an additional cost to have me enter ready.)(+2while I'm an attacker.)When you play me, discard 2."
+Raging Firebrand,6,1,Fury,4,Unit,"When you play me, the next spell you play this turn costsless."
+Ravenborn Tome,3,0,Fury,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:: The next spell you play this turn deals 1 Bonus Damage.(Each instance of damage the spell deals is increased by
+1.)"
+Shakedown,2,1,Fury,0,Spell,"(Play any time, even before spells and abilities resolve.)Choose an enemy unit. Deal 6 to it unless its controller has you draw 2."
+"Tryndamere, Barbarian",7,2,Fury,8,Unknown,"When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you score 1 Point."
+"Vayne, Hunter",4,1,Fury,2,Unknown,"(+3while I'm an attacker.)If an opponent controls a battlefield, I enter ready.
+When I conquer, you may payto return me to my owner's hand."
+"Vi, Destructive",2,1,Fury,3,Unknown,(I can move from battlefield to battlefield.)Recycle 1 from your trash: Give me +1this turn.
+Immortal Phoenix,3,1,Fury,3,Unit,"(+2while I'm an attacker.)When you kill a unit with a spell, you may payto play me from your trash."
+Kadregrin the Infernal,9,2,Fury,9,Unit,"When you play me, draw 1 for each of yourunits.(A unit is Mighty while it has 5+.)"
+"Kai'Sa, Survivor",4,0,Fury,4,Unknown,"(You may payas an additional cost to have me enter ready.)When I conquer, draw 1."
+"Kai'Sa, Survivor",4,0,Fury,4,Unknown,"(You may payas an additional cost to have me enter ready.)When I conquer, draw 1."
+Seal of Rage,0,1,Fury,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Volibear, Furious",10,2,Fury,9,Unknown,"(Opponents must playto choose me with a spell or effect.)When I attack, deal 5 damage split among any number of enemy units here."
+"Volibear, Furious",10,2,Fury,9,Unknown,"(Opponents must playto choose me with a spell or effect.)When I attack, deal 5 damage split among any number of enemy units here."
+Calm Rune,0,0,Calm,0,Unknown,-
+Calm Rune,0,0,Calm,0,Unknown,-
+Charm,1,1,Calm,0,Spell,Move an enemy unit.
+Clockwork Keeper,2,0,Calm,2,Unit,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+You may payas an additional cost to play me.
+
+When you play me, if you paid the additional cost, draw 1."
+Defy,1,1,Calm,0,Spell,"(Play any time, even before spells and abilities resolve.)Counter a spell that costs no more thanand no more than."
+En Garde,1,0,Calm,0,Spell,"(Play any time, even before spells and abilities resolve.)Give a friendly unit +1this turn, then an additional +1this turn if it is the only unit you control there."
+Find Your Center,3,0,Calm,0,Spell,"(Play on your turn or in showdowns.)If an opponent's score is within 3 points of the Victory Score, this costsless.
+Draw 1 and channel 1 rune exhausted."
+Meditation,2,0,Calm,0,Spell,"(Play any time, even before spells and abilities resolve.)As an additional cost to play this, you may exhaust a friendly unit. If you do, draw 2. Otherwise, draw 1."
+Playful Phantom,5,0,Calm,5,Unit,.
+Rune Prison,2,1,Calm,0,Spell,(Play on your turn or in showdowns.)Stun a unit.(It doesn't deal combat damage this turn.)
+Solari Shieldbearer,3,0,Calm,2,Unit,"When you play me, stun a unit.(It doesn't deal combat damage this turn.)"
+Stalwart Poro,2,0,Calm,2,Unit,[Shield1](I have +1 might while defending)
+Stand United,3,0,Calm,0,Spell,"(Hide now forto react with later for.)(Play on your turn or in showdowns.)Buff a friendly unit. Buffs give an additional +1to friendly units this turn.(To buff a unit, give it a +1buff if it doesn't already have one.)"
+Sunlit Guardian,3,0,Calm,3,Unit,(+1while I'm a defender.)(I must be assigned combat damage first.)
+Wielder of Water,3,0,Calm,2,Unit,"While I'm attacking or defending alone, I have +2."
+Adaptatron,4,0,Calm,3,Unit,"When I conquer, you may kill a gear. If you do, buff me.(If I don't have a buff, I get a +1buff.)"
+Block,2,0,Calm,0,Spell,(Hide now forto react with later for.)(Play on your turn or in showdowns.)Give a unitandthis turn.(+3while it's a defender. It must be assigned combat damage first.)
+Discipline,2,0,Calm,0,Spell,"(Play any time, even before spells and abilities resolve.)Give a unit +2this turn. Draw 1."
+Eclipse Herald,7,1,Calm,7,Unit,"When you stun an enemy unit, ready me and give me +1this turn."
+Mask of Foresight,2,0,Calm,0,Gear,"When a friendly unit attacks or defends alone, give it +1this turn."
+Poro Herder,3,1,Calm,3,Unit,"When you play me, if you control a Poro, buff me and draw 1.(if I don't have a buff, I get a +1buff.)"
+Reinforce,5,0,Calm,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Look at the top 5 cards of your Main Deck. You may banish a unit from among them, then play it, reducing its cost by. Recycle the remaining cards."
+Spirit's Refuge,2,1,Calm,0,Gear,"When you play this, buff a friendly unit.(If it doesn't have a buff, it gets a +1buff.)Friendly buffed units haveif they didn't already.(Opponents must payto choose those units with a spell or ability.)"
+Wind Wall,3,2,Calm,0,Spell,"(Play any time, even before spells and abilities resolve.)Counter a spell."
+Wizened Elder,4,0,Calm,4,Unit,"While I'm buffed, I have an additional +1."
+"Ahri, Alluring",5,1,Calm,4,Unknown,"When I hold, you score 1 point."
+"Ahri, Alluring",5,1,Calm,4,Unknown,"When I hold, you score 1 point."
+"Blitzcrank, Impassive",5,1,Calm,5,Unknown,"(I must be assigned combat damage first.)When you play me to a battlefield, you may move an enemy unit to here.
+When I hold, return me to my owner's hand."
+"Caitlyn, Patrolling",3,1,Calm,3,Unknown,I must be assigned combat damage last.: Deal damage equal to my Might to a unit at a battlefield. Use this ability only while I'm at a battlefield.
+Last Stand,3,1,Calm,0,Spell,"(Play on your turn or in showdowns.)Double a friendly unit's Might this turn. Give it. Kill it at the start of its controller's Beginning Phase, before scoring.)"
+Mageseeker Warden,6,1,Calm,5,Unit,"While I'm at a battlefield, opponents can only play units to their base.
+While I'm at a battlefield, spells and abilities can't ready enemy units and gear."
+Party Favors,3,0,Calm,0,Spell,"Each other player chooses Cards or Runes.
+For each player that chooses Cards, you and that player each draw 1.
+For each player that chooses Runes, you and that player each channel 1 rune exhausted."
+Solari Shrine,3,0,Calm,0,Gear,"When you kill a stunned enemy unit, you may exhaust this to draw 1."
+"Sona, Harmonious",4,1,Calm,4,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+At the end of your turn, if I'm at a battlefield, ready up to 4
+friendly runes."
+"Taric, Protector",4,1,Calm,4,Unknown,(+1while I'm a defender.)(I must be assigned combat damage first.)Other friendly units here have.
+Tasty Faefolk,7,0,Calm,6,Unit,"(You may playas an additional cost to have me enter ready.)- Channel 2 runes exhausted and draw 1.(When I die, get the effect.)"
+"Yasuo, Remorseful",6,2,Calm,6,Unknown,"When I attack, deal damage equal to my Might to an enemy unit here."
+"Yasuo, Remorseful",6,2,Calm,6,Unknown,"When I attack, deal damage equal to my Might to an enemy unit here."
+Zhonya's Hourglass,2,0,Calm,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Hide now forto react with later for.)If a friendly unit would die, kill this instead. Heal that unit,
+exhaust it, and recall it.(Send it to base. This isn't a move.)"
+"Lee Sin, Ascetic",5,1,Calm,5,Unknown,(+1while I'm a defender.): Buff me.(I get a +1buff.)I can have any number of buffs.
+"Lee Sin, Ascetic",5,1,Calm,5,Unknown,(+1while I'm a defender.): Buff me.(I get a +1buff.)I can have any number of buffs.
+"Leona, Zealot",6,1,Calm,6,Unknown,"If an opponent's score is within 3 points of the Victory Score, I enter ready.
+Stunned enemy units here have -8, to a minimum of 1."
+"Leona, Zealot",6,1,Calm,6,Unknown,"If an opponent's score is within 3 points of the Victory Score, I enter ready.
+Stunned enemy units here have -8, to a minimum of 1."
+Mystic Reversal,4,3,Calm,0,Spell,"(Play any time, even before spells and abilities resolve.)Gain control of a spell. You may make new choices for it."
+Seal of Focus,0,1,Calm,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+Whiteflame Protector,8,2,Calm,8,Unit,"When you play me, give a unit +8this turn."
+Consult the Past,4,0,Mind,0,Spell,"(Hide now for [power] to react with later for.)(Play any time, even before spells and abilities resolve.)Draw 2."
+Eager Apprentice,3,0,Mind,3,Unit,"While I'm at a battlefield, the Energy costs for spells you play is reduced by, to a minimum of."
+Falling Comet,5,0,Mind,0,Spell,(play on your turn or in showdowns.)Deal 6 to a unit at a battlefield.
+Jeweled Colossus,5,0,Mind,5,Unit,"(When you play me, look at the top card of your Main Deck. You may recycle it.)(+1while I'm a defender.)"
+Lecturing Yordle,3,0,Mind,2,Unit,"(I must be assigned combat damage first.)When you play me, draw 1."
+Mega-Mech,7,0,Mind,8,Unit,.
+Mind Rune,0,0,Mind,0,Unknown,-
+Mind Rune,0,0,Mind,0,Unknown,-
+Orb of Regret,1,0,Mind,0,Gear,": Give a unit -1this turn, to a minimum of 1."
+Pit Crew,3,0,Mind,3,Unit,"When you play a gear, ready me."
+Riptide Rex,6,2,Mind,6,Unit,"When you play me, deal 6 to an enemy unit at a battlefield."
+Smoke Screen,2,1,Mind,0,Spell,"(Play any time, even before spells and abilities resolve.)Give a unit -4this turn, to a minimum of 1."
+Sprite Call,3,0,Mind,0,Spell,"(Hide now forto react with later for.)(Play on your turn or in showdowns.)Play a ready 3Sprite unit token with.(Kill it at the start of its controller's Beginning Phase, before scoring.)"
+Stupefy,1,0,Mind,0,Spell,"(Play any time, even before spells and abilities resolve.)Give a unit -1this turn, to a minimum of 1. Draw 1."
+Watchful Sentry,2,0,Mind,1,Unit,"- Draw 1.(When I die, get the effect.)"
+Blastcone Fae,2,1,Mind,2,Unit,"(Hide now forto react with later for.)When you play me, give a unit -2this turn, to a minimum of 1."
+Energy Conduit,3,0,Mind,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+Garbage Grabber,2,0,Mind,0,Gear,"Recycle 3 from your trash,,: Draw 1."
+Gemcraft Seer,3,1,Mind,3,Unit,"(When you play me, look at the top card of your Main Deck. You may recycle it.)Other friendly units have."
+Mushroom Pouch,2,0,Mind,0,Gear,"At the start of your Beginning Phase, if you control a facedown card at a battlefield, draw 1."
+Portal Rescue,3,1,Mind,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play on your turn or in showdowns.)Banish a friendly unit, then its owner plays it to their base,
+ignoring its cost."
+Ravenbloom Student,2,0,Mind,2,Unit,"When you play a spell, give me +1this turn."
+Retreat,1,0,Mind,0,Spell,"(Play any time, even before spells and abilities resolve.)Return a friendly unit to its owner's hand. Its owner channels 1 rune exhausted."
+Singularity,6,2,Mind,0,Spell,Deal 6 to each of up to two units.
+Sprite Mother,4,1,Mind,3,Unit,"When you play me, play a ready 3Sprite unit token withhere.(Kill it at the start of its controller's Beginning Phase, before scoring.)"
+Ava Achiever,5,0,Mind,4,Unit,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When I attack, you may payto play a card withfrom your hand, ignoring its cost. If it’s a unit, play it here."
+Convergent Mutation,2,1,Mind,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play any time, even before spells and abilities
+resolve.)Choose a friendly unit. This turn, increase its Might to the
+Might of another friendly unit."
+"Dr. Mundo, Expert",8,2,Mind,6,Unknown,"My Might is increased by the number of cards on your trash.
+At the start of your Beginning Phase, recycle 3 from your trash."
+"Ekko, Recurrent",5,1,Mind,5,Unknown,"(You may payas an additional cost to have me enter ready.)- Recycle me to ready your runes.(When I die, get the effect.)"
+"Heimerdinger, Inventor",3,1,Mind,3,Unknown,"I have allabilities of all friendly legends, units and gear."
+"Kai'Sa, Evolutionary",6,1,Mind,6,Unknown,"(I can move from battlefield to battlefield.)When I conquer, you may play a spell from your trash with Energy cost less than your points without paying its Energy cost. Then recycle it.(You must still pay its Power cost.)"
+"Kai'Sa, Evolutionary",6,1,Mind,6,Unknown,"(I can move from battlefield to battlefield.)When I conquer, you may play a spell from your trash with Energy cost less than your points without paying its Energy cost. Then recycle it.(You must still pay its Power cost.)"
+"Malzahar, Fanatic",4,0,Mind,3,Unknown,"Kill a friendly unit or gear,:-.(Use on your turn or in showdowns. Abilities that add resources can't be reacted to.)"
+Progress Day,6,1,Mind,0,Spell,Draw 4.
+Promising Future,5,1,Mind,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Each player looks at the top 5 cards of their Main Deck,
+banishes one of them, then recycles the rest. Starting with the next
+player, each player plays those cards, ignoring Energy
+costs.(They must still pay Power costs.)"
+Thousand-Tailed Watcher,7,1,Mind,7,Unit,"(You may payas an additional cost to have me enter ready.)When you play me, give enemy units -3this turn, to a minimum of 1."
+"Viktor, Innovator",4,1,Mind,3,Unknown,"When you play a card on an opponent's turn, play a 1Recruit unit token in your base."
+"Viktor, Innovator",4,1,Mind,3,Unknown,"When you play a card on an opponent's turn, play a 1Recruit unit token in your base."
+Wraith of Echoes,6,1,Mind,5,Unit,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗥𝗶𝗼𝘁 𝗙𝗔𝗤 𝗮𝗻𝗱 𝗥𝘂𝗹𝗲𝘀 𝗨𝗽𝗱𝗮𝘁𝗲
+The first time another friendly unit dies each turn, draw 1"
+"Ahri, Inquisitive",3,1,Mind,3,Unknown,"When I attack or defend, give an enemy unit here -2this turn, to a minimum of 1."
+"Ahri, Inquisitive",3,1,Mind,3,Unknown,"When I attack or defend, give an enemy unit here -2this turn, to a minimum of 1."
+Seal of Insight,0,1,Mind,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Teemo, Strategist",2,1,Mind,2,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Hide now forto react with later for.)When I defend, choose an enemy unit here and reveal the
+top 5 cards of your Main Deck. Deal 1 to that unit for each
+card withrevealed this way, then recycle the
+revealed cards."
+"Teemo, Strategist",2,1,Mind,2,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Hide now forto react with later for.)When I defend, choose an enemy unit here and reveal the
+top 5 cards of your Main Deck. Deal 1 to that unit for each
+card withrevealed this way, then recycle the
+revealed cards."
+Time Warp,10,4,Mind,0,Spell,Take a turn after this one. Banish this.
+Unchecked Power,7,2,Mind,0,Spell,"Exhaust all friendly units, then deal 12 to all units at battlefields."
+Arena Bar,3,0,Body,0,Gear,": Buff an exhausted friendly unit.(if it doesn't have a buff, it gets a +1buff.)"
+Bilgewater Bully,6,0,Body,6,Unit,"While I'm buffed, I have.(I can move from battlefield to battlefield.)"
+Body Rune,0,0,Body,0,Unknown,-
+Body Rune,0,0,Body,0,Unknown,-
+Cannon Barrage,2,1,Body,0,Spell,"(Play any time, even before spells and abilities resolve.)Deal 2 to all enemy units in combat."
+Challenge,2,1,Body,0,Spell,(Play on your turn or in showdowns.)Choose a friendly unit and an enemy unit. They deal damage equal to their Mights to each other.
+Confront,2,0,Body,0,Spell,"(Play on your turn or in showdowns.)Units you play this turn enter ready.
+Draw 1."
+Crackshot Corsair,3,0,Body,3,Unit,"When I attack, deal 1 to an enemy unit here."
+Dune Drake,5,0,Body,5,Unit,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When I attack, give me +2this turn if there is a ready
+enemy unit here."
+First Mate,3,0,Body,3,Unit,"When you play me, ready another unit."
+Flurry of Blades,1,0,Body,0,Spell,"(Play any time, even before spells and abilities resolve.)Deal 1 to all units at battlefields."
+Mobilize,2,0,Body,0,Spell,"Channel 1 rune exhausted. If you can't, draw 1."
+Pakaa Cub,3,0,Body,3,Unit,(Hide now forto react with later for.)
+Pit Rookie,2,0,Body,2,Unit,"When you play me, buff another friendly unit.(If it doesn't have a buff, it gets +1buff.)"
+Stormclaw Ursine,7,0,Body,6,Unit,"(I must be assigned combat damage first.)When you play me, channel 1 rune exhausted."
+Catalyst of Aeons,4,0,Body,0,Spell,"Channel 2 runes exhausted. If you couldn't channel 2 runes this way, draw 1."
+Cithria of Cloudfield,2,0,Body,1,Unit,"When you play another unit, buff me.(If I don't have a buff, I get a +1buff.)"
+Herald of Scales,4,0,Body,3,Unit,"Your Dragons' Energy costs are reduced by, to a minimum of."
+Kinkou Monk,4,1,Body,4,Unit,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When you play me, buff up to two other friendly units.(Each one that doesn't have a buff gets a +1buff.)"
+Mountain Drake,9,0,Body,10,Unit,.
+Pirate's Haven,3,0,Body,0,Gear,"When you ready a friendly unit, give it +1this turn."
+Spoils of War,4,1,Body,0,Spell,"(Play any time, even before spells and abilities resolve.)If an enemy unit has died this turn, this costsless.
+Draw 2."
+Unyielding Spirit,1,1,Body,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗥𝗶𝗼𝘁 𝗙𝗔𝗤 𝗮𝗻𝗱 𝗥𝘂𝗹𝗲𝘀 𝗨𝗽𝗱𝗮𝘁𝗲Prevent all damage that would be dealt this turn by spells
+and abilities."
+Wallop,2,0,Body,0,Spell,"(Play on your turn or in showdowns.)As you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost. Ready a unit."
+Wildclaw Shaman,4,0,Body,3,Unit,"When you play me, you may spend a buff to buff me and ready me.(If I don't have a buff, I get a +1buff.)"
+"Anivia, Primal",7,2,Body,8,Unknown,"When I attack, deal 3 to all enemy units here."
+Carnivorous Snapvine,5,2,Body,6,Unit,"When you play me, choose an enemy unit at a battlefield. We deal damage equal to our Mights to each other."
+Kraken Hunter,3,2,Body,5,Unit,"(You may payas an additional cost to have me enter ready.)(+1while i'm an attacker.)As you play me, you may spend any number of buffs as an additional cost. Reduce my cost byfor each buff you spend."
+"Lee Sin, Centered",6,0,Body,6,Unknown,(You may payas an additional cost to have me enter ready.)Other buffed friendly units at my battlefield have +2.
+"Lee Sin, Centered",6,0,Body,6,Unknown,(You may payas an additional cost to have me enter ready.)Other buffed friendly units at my battlefield have +2.
+Mistfall,3,0,Body,0,Gear,"When you buff a friendly unit, you may payand exhaust this to ready it."
+Overt Operation,5,2,Body,0,Spell,"(play on your turn or in showdowns.)For each friendly unit, you may spend its buff to ready it. Then buff all friendly units.(Each one that doesn't have a buff gets a +1buff.)"
+Primal Strength,4,1,Body,0,Spell,(Play on your turn or in showdowns.)Give a unit +7this turn.
+"Qiyana, Victorious",4,1,Body,4,Unknown,"(Opponents must pay [power] to choose me with a spell or ability.)When I conquer, draw 1 or channel 1 rune exhausted."
+Sabotage,1,1,Body,0,Spell,"Choose an opponent. They reveal their hand. Choose a non-unit card from it, and recycle that card."
+"Udyr, Wildman",6,1,Body,6,Unknown,"Spend my buff: Choose one you've not chosen turn --
+
+Deal 2 to a unit at a battlefield.
+Stun a unit at a battlefield
+Ready me.
+Give methis turn."
+"Volibear, Imposing",12,2,Body,10,Unknown,"(+3while I'm a defender.)(I must be assigned combat damage first.)When an opponent moves to a battlefield other than mine, draw 1.(Bases are not battlefields.)"
+"Volibear, Imposing",12,2,Body,10,Unknown,"(+3while I'm a defender.)(I must be assigned combat damage first.)When an opponent moves to a battlefield other than mine, draw 1.(Bases are not battlefields.)"
+"Warwick, Hunter",6,1,Body,5,Unknown,"I enter ready.
+When I attack, kill all damaged enemy units here."
+Dazzling Aurora,9,2,Body,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+At the end of your turn, reveal cards from the top of your
+Main Deck until you reveal a unit and banish it. Play it,
+ignoring its cost, and recycle the rest."
+Deadbloom Predator,8,2,Body,8,Unit,(Opponents must playto choose me with a spell or effect.)You may play me to an occupied enemy battlefield.
+"Miss Fortune, Captain",5,1,Body,5,Unknown,"(You may payas an additional cost to have me enter ready.)(I can move from battlefield to battlefield.)The first time I move each turn, you may ready something else that's exhausted."
+"Miss Fortune, Captain",5,1,Body,5,Unknown,"(You may payas an additional cost to have me enter ready.)(I can move from battlefield to battlefield.)The first time I move each turn, you may ready something else that's exhausted."
+Seal of Strength,0,1,Body,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Sett, Brawler",5,1,Body,4,Unknown,"When I'm played and when I conquer, buff me.(If I don't have a buff, I get a +1buff.)Spend my buff: Give me +4this turn."
+"Sett, Brawler",5,1,Body,4,Unknown,"When I'm played and when I conquer, buff me.(If I don't have a buff, I get a +1buff.)Spend my buff: Give me +4this turn."
+Cemetery Attendant,3,1,Chaos,3,Unit,"When you play me, return a unit from your trash to your hand."
+Chaos Rune,0,0,Chaos,0,Unknown,-
+Chaos Rune,0,0,Chaos,0,Unknown,-
+Ember Monk,4,0,Chaos,4,Unit,"When you play a card from, give me +2this turn."
+Fight or Flight,2,0,Chaos,0,Spell,(Hide now forto react with later for.)(Play on your turn or in showdowns.)Move a unit from a battlefield to its base.
+Gust,1,0,Chaos,0,Spell,"(Play any time, even before spells and abilities resolve.)Return a unit at a battlefield with 3or less to its owner's hand."
+Morbid Return,2,0,Chaos,0,Spell,(Play on your turn or in showdowns.)Return a unit from your trash to your hand.
+Mystic Poro,2,0,Chaos,2,Unit,"(When you play me, look at the top card of your Main Deck. You may recycle it.)"
+Rebuke,2,2,Chaos,0,Spell,(Play on your turn or in showdowns.)Return a unit at a battlefield to its owner's hand.
+Ride the Wind,2,1,Chaos,0,Spell,(play on your turn or in showdowns.)Move a friendly unit and ready it.
+Sai Scout,6,0,Chaos,5,Unit,"(When you play me, look at the top card of your Main Deck. You may recycle it.)You may play me to an open battlefield."
+Shipyard Skulker,3,0,Chaos,3,Unit,.
+Sneaky Deckhand,3,0,Chaos,2,Unit,You may play me to an open battlefield.
+Stealthy Pursuer,4,1,Chaos,4,Unit,"When a friendly unit moves from my location, I may be moved with it."
+Undercover Agent,5,1,Chaos,5,Unit,"- Discard 2, then draw 2.(When I die, get the effect.)"
+Acceptable Losses,1,0,Chaos,0,Spell,(Play on your turn or in showdowns.)Each player kills one of their gear.
+Fading Memories,4,1,Chaos,0,Spell,"Give a unit at a battlefield or a gear.(Kill it at the start of its controller's Beginning Phase, before.)"
+Pack of Wonders,2,0,Chaos,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:: Return another friendly gear, unit, or facedown card to
+its owner's hand."
+Scrapheap,2,0,Chaos,0,Gear,"When this is played, discarded, or killed, draw 1."
+Stacked Deck,1,0,Chaos,0,Spell,(play on your turn or in showdowns.)Look at the top 3 cards of your Main Deck. Put 1 into your hand and recycle the rest.
+The Syren,2,0,Chaos,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:,: Move a friendly unit at a battlefield to its base."
+Traveling Merchant,2,0,Chaos,2,Unit,"When I move, discard 1, then draw 1."
+Treasure Trove,2,0,Chaos,0,Gear,"When this leaves the board, draw 1 and channel 1 rune exhausted.,: Kill this."
+Whirlwind,4,1,Chaos,0,Spell,"Starting with the next player, each player may return a unit to its owner's hand."
+Zaunite Bouncer,4,2,Chaos,2,Unit,"When you play me, return another unit at a battlefield to its owner's hand."
+"Kayn, Unleashed",6,1,Chaos,6,Unknown,"(I can move from battlefield to battlefield.)If I have moved twice this turn, I don't take damage."
+"Kog'Maw, Caustic",3,1,Chaos,1,Unknown,"- Deal 4 to all units at my battlefield.(When I die, get the effect)"
+Maddened Marauder,5,0,Chaos,4,Unit,"(I must be assigned combat damage first.)When you play me, move a unit from a battlefield to its base."
+Mindsplitter,7,2,Chaos,7,Unit,"When you play me, choose an opponent. They reveal their hand. Choose a card from it, and they discard that card."
+"Miss Fortune, Buccaneer",4,1,Chaos,4,Unknown,"You may play me to an open battlefield.
+Friendly units may be played to open battlefields."
+"Miss Fortune, Buccaneer",4,1,Chaos,4,Unknown,"You may play me to an open battlefield.
+Friendly units may be played to open battlefields."
+"Nocturne, Horrifying",4,1,Chaos,4,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(I can move from battlefield to battlefield.)As you look at or reveal me from the top of your deck, you
+may banish me. If you do, you may play me for."
+Rhasa the Sunderer,10,1,Chaos,6,Unit,I costless for each card in your trash.
+Soulgorger,8,2,Chaos,5,Unit,"When you play me, you may play a unit from your trash, ignoring its Energy cost."
+"Teemo, Scout",2,0,Chaos,1,Unknown,"(Hide now forto react with later for.)When you play me, give me +3this turn."
+"Teemo, Scout",2,0,Chaos,1,Unknown,"(Hide now forto react with later for.)When you play me, give me +3this turn."
+The Harrowing,6,2,Chaos,0,Spell,"Play a unit from your trash, ignoring its Energy cost.(You must still pay its Power cost.)"
+Tideturner,2,0,Chaos,2,Unit,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Hide now forto react with later for.)When you play me, you may choose a unit you control at
+another location. Move me to its location and it to my
+original location."
+"Twisted Fate, Gambler",4,0,Chaos,4,Unknown,"When I attack, reveal the top rune of your rune deck, then recycle it. Do one of the following based on its domain:- Deal 2 to an enemy unit here and 1 to all other enemy units here.- Draw 1.- Stun an enemy unit."
+Invert Timelines,3,1,Chaos,0,Spell,"Each player discards their hand, then draws 4."
+"Jinx, Rebel",5,1,Chaos,5,Unknown,"When you discard one or more cards, ready me and give me +1this turn."
+"Jinx, Rebel",5,1,Chaos,5,Unknown,"When you discard one or more cards, ready me and give me +1this turn."
+Possession,8,3,Chaos,0,Spell,(Play on your turn or in showdowns.)Choose an enemy unit at a battlefield. Take control of it and recall it.(Send it to your base. This isn't a move.)
+Seal of Discord,0,1,Chaos,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Yasuo, Windrider",5,1,Chaos,4,Unknown,"(I can move from battlefield to battlefield.)The third time I move in a turn, you score 1 point."
+"Yasuo, Windrider",5,1,Chaos,4,Unknown,"(I can move from battlefield to battlefield.)The third time I move in a turn, you score 1 point."
+Back to Back,3,0,Order,0,Spell,"(Play any time, even before spells and abilities resolve.)Give two friendly units each +2this turn."
+Call to Glory,3,0,Order,0,Spell,"(Play any time, even before spells and abilities resolve.)As you play this, you may spend a buff as an additional cost. If you do, ignore this spell's cost.
+Give a unit +3this turn."
+Cruel Patron,4,0,Order,6,Unit,"As an additional cost to play me, kill a friendly unit."
+Cull the Weak,2,1,Order,0,Spell,Each player kills one of their units.
+Daring Poro,2,0,Order,2,Unit,(+1while I'm an attacker.)
+Faithful Manufactor,3,0,Order,2,Unit,"When you play me, play a 1Recruit unit token here."
+Forge of the Future,2,0,Order,0,Gear,"When you play this, play a 1Recruit unit token at your base.
+
+Kill this: Recycle up to 4 cards from trashes."
+Hidden Blade,2,1,Order,0,Spell,(Hide now forto react with later for.)(Play on your turn or in showdowns.)Kill a unit at a battlefield. Its controller draws 2.
+Order Rune,0,0,Order,0,Unknown,.
+Order Rune,0,0,Order,0,Unknown,.
+Petty Officer,5,0,Order,5,Unit,(+1while I'm an attacker.)
+Soaring Scout,2,0,Order,1,Unit,"- Channel 1 rune exhausted.(When I die, get the effect.)"
+Trifarian Gloryseeker,2,0,Order,2,Unit,"When you play me, buff me.(If I don't have a buff, I get a +1buff. Get the effect if you've played another card this turn.)"
+Vanguard Captain,3,1,Order,3,Unit,"- When you play me, play two 1Recruit unit token here.(Get the effect if you've played another card this turn.)"
+Vanguard Sergeant,4,0,Order,4,Unit,.
+Facebreaker,2,0,Order,0,Spell,(Hide now for [power] to react with later for.)(play on your turn or in showdowns.)Stun a friendly unit and an enemy unit at the same battlefield.(They don't deal combat damage this turn.)
+Imperial Decree,5,2,Order,0,Spell,"(Play on your turn or in showdowns.)When any unit takes damage this turn, kill it."
+Noxian Drummer,3,0,Order,3,Unit,"When I move to a battlefield, play a 1Recruit unit token here.(It is also at the battlefield.)"
+Peak Guardian,6,1,Order,5,Unit,"When you play me, buff me. Then, if I am at a battlefield, buff all other friendly units there.(To buff a unit give it a +1if it doesn't already have one.)"
+Salvage,2,1,Order,0,Spell,𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play on your turn or in showdowns.)You may kill up to one gear. Draw 1.
+Solari Chief,5,1,Order,4,Unit,"When you play me, choose an enemy unit. If it is stunned, kill it. Otherwise, stun it.(it doesn't deal combat damage this turn.)"
+Spectral Matron,4,2,Order,4,Unit,"When you play me, you may play a unit costing no more thanand no more thanfrom your trash, ignoring its cost."
+Symbol of the Solari,1,0,Order,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗥𝗶𝗼𝘁 𝗙𝗔𝗤 𝗮𝗻𝗱 𝗥𝘂𝗹𝗲𝘀 𝗨𝗽𝗱𝗮𝘁𝗲
+If a combat where you are the attacker ends in a tie that
+would recall any of your units, recall all units at that
+battlefield instead.(Send them to base. This isn't a move.
+Ties are calculated after combat damage is dealt.)"
+Vanguard Helm,2,0,Order,0,Gear,"When a buffed friendly unit dies, buff another friendly unit.(If it doesn't have a buff, it gets a +1buff.)"
+Vengeance,4,2,Order,0,Spell,Kill a unit.
+Albus Ferros,4,0,Order,3,Unit,"When you play me, spend any number of buffs.
+For each buff spent, channel 1 rune exhausted."
+Commander Ledros,6,4,Order,8,Unit,"As you play me, you may kill any number of friendly units as an additional cost. Reduce my cost byfor each killed this way.(Opponents must payto choose me with a spell or ability.)(I can move from battlefield to battlefield.)"
+"Fiora, Victorious",4,0,Order,4,Unknown,"While I'm, I have,and.(I'm Mighty while I have 5+.)"
+Grand Strategem,6,3,Order,0,Spell,(Play on your turn or in showdowns.)Give friendly units +5this turn.
+Harnessed Dragon,8,2,Order,6,Unit,"When you play me, kill an enemy unit."
+"Karma, Channeler",6,1,Order,6,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(When you play me, look at the top card of your
+Main Deck. You may recycle it.)When you recycle one or more cards to your Main Deck, buff a friendly unit.(If it doesn't have a buff, it gets a +1buff. Runes aren't cards.)"
+"Karthus, Eternal",3,1,Order,3,Unknown,Yourtrigger an additional time
+King's Edict,6,2,Order,0,Spell,"Starting with the next player, each other player chooses a unit you don't control that hasn't been chosen for this spell. Kill those units."
+"Leona, Determined",4,1,Order,4,Unknown,"(+1while I'm a defender.)When I attack, stun an enemy unit here.(It doesn't deal combat damage this turn.)"
+"Leona, Determined",4,1,Order,4,Unknown,"(+1while I'm a defender.)When I attack, stun an enemy unit here.(It doesn't deal combat damage this turn.)"
+Machine Evangel,5,1,Order,4,Unit,"- Play three 1Recruit unit tokens into your base.(When I die, get the effect.)"
+"Sett, Kingpin",4,1,Order,5,Unknown,(I must be assigned combat damage first.)I get +1for each buffed friendly unit at my battlefield.
+"Sett, Kingpin",4,1,Order,5,Unknown,(I must be assigned combat damage first.)I get +1for each buffed friendly unit at my battlefield.
+"Shen, Kinkou",3,1,Order,3,Unknown,"(Play any time, even before spells and abilities resolve, including to a battlefield you control.)(+2while I'm a defender.)(I must be assigned combat damage first.)"
+Baited Hook,3,0,Order,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:,: Kill a friendly unit. Look at the top 5 cards of
+your Main Deck. You may banish a unit from among them
+that has Might up to 1 more than the killed unit and play it,
+ignoring its cost. Then recycle the rest."
+"Darius, Executioner",6,1,Order,6,Unknown,"- When you play me, ready me.(Get the effect if you've played another card this turn)Other friendly units have +1here."
+"Darius, Executioner",6,1,Order,6,Unknown,"- When you play me, ready me.(Get the effect if you've played another card this turn)Other friendly units have +1here."
+Divine Judgment,7,2,Order,0,Spell,"Each player chooses 2 units, 2 gear, 2 runes, and 2 cards in their hands. Recycle the rest."
+Seal of Unity,0,1,Order,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Viktor, Leader",4,1,Order,4,Unknown,"When another non-Recruit unit you control dies, play a 1Recruit unit token into your base."
+"Viktor, Leader",4,1,Order,4,Unknown,"When another non-Recruit unit you control dies, play a 1Recruit unit token into your base."
+"Kai'Sa, Daughter of the Void",0,0,"Fury, Mind",0,Unknown,:-. Use only to play spells.(Abilities that add resources can't be reacted to.)
+Icathian Rain,7,3,"Fury, Mind",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Deal 2 to a unit.
+Deal 2 to a unit.
+Deal 2 to a unit.
+Deal 2 to a unit.
+Deal 2 to a unit.
+Deal 2 to a unit."
+"Volibear, Relentless Storm",0,0,"Body, Fury",0,Unknown,"When you play aunit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+"
+Stormbringer,6,2,"Body, Fury",0,Unknown,"Choose a friendly unit in your base. Deal damage equal to its Might to all enemy units at a battlefield, then move your unit there."
+"Jinx, Loose Cannon",0,0,"Fury, Chaos",0,Unknown,"At start of your Beginning Phase, draw 1 if you have 1 or fewer cards in your hand."
+Super Mega Death Rocket!,4,1,"Fury, Chaos",0,Unknown,"Deal 5 to a unit.
+When you conquer, you may discard 1 to return this from your trash to your hand."
+"Darius, Hand of Noxus",0,0,"Fury, Order",0,Unknown,",-(Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)"
+Noxian Guillotine,4,1,"Fury, Order",0,Unknown,(Play on your turn or in showdowns.)Choose a unit. Kill it the next time it takes damage this turn.- Kill it now instead.(Get the effect if you've played another card this turn.)
+"Ahri, Nine-Tailed Fox",0,0,"Calm, Mind",0,Unknown,"When an enemy unit attacks a battlefield you control, give it -1this turn, to a minimum of 1."
+Fox-Fire,3,0,"Calm, Mind",0,Unknown,(Hide now forto react with later for.)(Play on your turn or in showdowns.)Kill any number of units at a battlefield with total Might 4 or less.
+"Lee Sin, Blind Monk",0,0,"Body, Calm",0,Unknown,",: Buff a friendly unit.(If it doesn't have a buff, it gets a +1buff.)"
+Dragon's Rage,4,1,"Body, Calm",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Move an enemy unit. Then do this: Choose another enemy
+unit at its destination. They deal damage equal to their
+Mights to each other."
+"Yasuo, Unforgiven",0,0,"Calm, Chaos",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:,: Move a friendly unit to or from its base."
+Last Breath,3,2,"Calm, Chaos",0,Unknown,(Play on your turn or in showdowns.)Ready a friendly unit. It deals damage equal to its Might to an enemy at a battlefield.
+"Leona, Radiant Dawn",0,0,"Calm, Order",0,Unknown,"When you stun one or more enemy units, buff a friendly unit.(If it doesn't have a buff, it gets a +1buff.)"
+Zenith Blade,3,2,"Calm, Order",0,Unknown,(Play on your turn or in showdowns.)Stun an enemy at a battlefield. You may move a friendly unit to that enemy unit's battlefield.(A stunned unit doesn't deal combat damage this turn.)
+"Teemo, Swift Scout",0,0,"Mind, Chaos",0,Unknown,"You may payto hide a card withinstead of.,: Put a Teemo unit you own into your hand from your Champion Zone or the board."
+Guerilla Warfare,2,1,"Mind, Chaos",0,Unknown,Return up to two cards withfrom your trash to your hand. You can hide ignoring costs this turn.
+"Viktor, Herald of the Arcane",0,0,"Order, Mind",0,Unknown,",: Play a 1Recruit unit token."
+Siphon Power,2,1,"Order, Mind",0,Unknown,"(Play any time, even before spells and abilities resolve.)Choose a battlefield. Give friendly units there +1this turn and enemy units there -1this turn, to a minimum of 1."
+"Miss Fortune, Bounty Hunter",0,0,"Body, Chaos",0,Unknown,: Give a unitthis turn.(It can move from battlefield to battlefield.)
+Bullet Time,1,0,"Body, Chaos",0,Unknown,(Play on your turn or in showdowns.)Pay any amount ofto deal that much damage to all enemy units at a battlefield.
+"Sett, The Boss",0,0,"Body, Order",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+If a buffed unit you control would die, you may pay,
+exhaust me, and spend its buff to heal it, exhaust it, and
+recall it instead.(Send it to base. This isn't a move.)When you conquer, ready me."
+Showstopper,1,1,"Body, Order",0,Unknown,"Buff a friendly unit in your base, then move it to a battlefield.(If it doesn't have a buff, it gets a +1buff.)"
+Recruit v2,0,0,,1,Unknown,.
+Recruit v3,0,0,,1,Unknown,.
+Recruit,0,0,,1,Unknown,.
+Sprite,0,0,,3,Unknown,"(Kill me at the start of your Beginning Phase, before scoring.)"
+Altar to Unity,0,0,,0,Battlefield,"When you hold here, play a 1Recruit unit token in your base."
+Aspirant's Climb,0,0,,0,Battlefield,Increase the points needed to win the game by 1.
+Back-Alley Bar,0,0,,0,Battlefield,"When a unit moves from here, give it +1this turn."
+Bandle Tree,0,0,,0,Battlefield,You may hide an additional card here.
+Fortified Position,0,0,,0,Battlefield,"When you defend here, choose a unit. It gainsthis combat.(+2while It's a defender.)"
+Grove of the God-Willow,0,0,,0,Battlefield,"When you hold here, draw 1."
+Hallowed Tomb,0,0,,0,Battlefield,"When you hold here, you may return your Chosen Champion from your trash to your Champion Zone if it is empty."
+Monastery of Hirana,0,0,,0,Battlefield,"When you conquer here, you may spend a buff to draw 1."
+Navori Fighting Pit,0,0,,0,Battlefield,"When you hold here, buff a unit here.(If it doesn't have a buff, it gets a +1buff.)"
+Obelisk of Power,0,0,,0,Battlefield,"At the start of each Player's first Beginning Phase, that player channels 1 rune."
+Reaver's Row,0,0,,0,Battlefield,"When you defend here, you may move a friendly unit here to base."
+Reckoner's Arena,0,0,,0,Battlefield,"When you hold this, activate the conquer abilities of units here."
+Sigil of the Storm,0,0,,0,Battlefield,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When you conquer here, you must recycle one of your
+runes.(This doesn't choose anything.)"
+Startipped Peak,0,0,,0,Battlefield,"When you hold here, you may channel 1 rune exhausted."
+Targon's Peak,0,0,,0,Battlefield,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When you conquer here, ready up to 2 runes at the end of
+this turn."
+The Arena's Greatest,0,0,,0,Battlefield,"At the start of each player's first Beginning Phase, that player gains 1 point."
+The Candlelit Sanctum,0,0,,0,Battlefield,"When you conquer here, look at the top two cards of your Main Deck. You may recycle one or both of them. Put those you don't back in any order."
+The Dreaming Tree,0,0,,0,Battlefield,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When a player chooses a friendly unit here with a spell for the first time each turn, they draw 1."
+The Grand Plaza,0,0,,0,Battlefield,"When you hold here, if you have 7+ units here, you win the game."
+Trifarian War Camp,0,0,,0,Battlefield,Units here have +1.(This includes attackers.)
+Vilemaw's Lair,0,0,,0,Battlefield,Units can't move from here to base.
+Void Gate,0,0,,0,Battlefield,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Spells and abilities deal 1 Bonus Damage to units here.(Each instance of damage the spell deals to a unit here is
+increased by 1.)"
+Windswept Hillock,0,0,,0,Battlefield,Units here have.(They can move from battlefield to battlefield.)
+Zaun Warrens,0,0,,0,Battlefield,"When you conquer here, discard 1, then draw 1."
+"Kai'Sa, Daughter of the Void",0,0,"Fury, Mind",0,Unknown,:-. Use only to play spells.(Abilities that add resources can't be reacted to.)
+"Kai'Sa, Daughter of the Void",0,0,"Fury, Mind",0,Unknown,:-. Use only to play spells.(Abilities that add resources can't be reacted to.)
+"Volibear, Relentless Storm",0,0,"Body, Fury",0,Unknown,"When you play aunit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+"
+"Volibear, Relentless Storm",0,0,"Body, Fury",0,Unknown,"When you play aunit, you may exhaust me to channel 1 rune exhausted. (A unit is Mighty while it has 5+"
+"Jinx, Loose Cannon",0,0,"Fury, Chaos",0,Unknown,"At start of your Beginning Phase, draw 1 if you have 1 or fewer cards in your hand."
+"Jinx, Loose Cannon",0,0,"Fury, Chaos",0,Unknown,"At start of your Beginning Phase, draw 1 if you have 1 or fewer cards in your hand."
+"Darius, Hand of Noxus",0,0,"Fury, Order",0,Unknown,",-(Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)"
+"Darius, Hand of Noxus",0,0,"Fury, Order",0,Unknown,",-(Abilities that add resources can't be reacted to. Get the effect if you've played a card this turn.)"
+"Ahri, Nine-Tailed Fox",0,0,"Calm, Mind",0,Unknown,"When an enemy unit attacks a battlefield you control, give it -1this turn, to a minimum of 1."
+"Ahri, Nine-Tailed Fox",0,0,"Calm, Mind",0,Unknown,"When an enemy unit attacks a battlefield you control, give it -1this turn, to a minimum of 1."
+"Lee Sin, Blind Monk",0,0,"Body, Calm",0,Unknown,",: Buff a friendly unit.(If it doesn't have a buff, it gets a +1buff.)"
+"Lee Sin, Blind Monk",0,0,"Body, Calm",0,Unknown,",: Buff a friendly unit.(If it doesn't have a buff, it gets a +1buff.)"
+"Yasuo, Unforgiven",0,0,"Calm, Chaos",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:,: Move a friendly unit to or from its base."
+"Yasuo, Unforgiven",0,0,"Calm, Chaos",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:,: Move a friendly unit to or from its base."
+"Leona, Radiant Dawn",0,0,"Calm, Order",0,Unknown,"When you stun one or more enemy units, buff a friendly unit.(If it doesn't have a buff, it gets a +1buff.)"
+"Leona, Radiant Dawn",0,0,"Calm, Order",0,Unknown,"When you stun one or more enemy units, buff a friendly unit.(If it doesn't have a buff, it gets a +1buff.)"
+"Teemo, Swift Scout",0,0,"Mind, Chaos",0,Unknown,"You may payto hide a card withinstead of.,: Put a Teemo unit you own into your hand from your Champion Zone or the board."
+"Teemo, Swift Scout",0,0,"Mind, Chaos",0,Unknown,"You may payto hide a card withinstead of.,: Put a Teemo unit you own into your hand from your Champion Zone or the board."
+"Viktor, Herald of the Arcane",0,0,"Order, Mind",0,Unknown,",: Play a 1Recruit unit token."
+"Viktor, Herald of the Arcane",0,0,"Order, Mind",0,Unknown,",: Play a 1Recruit unit token."
+"Miss Fortune, Bounty Hunter",0,0,"Body, Chaos",0,Unknown,: Give a unitthis turn.(It can move from battlefield to battlefield.)
+"Miss Fortune, Bounty Hunter",0,0,"Body, Chaos",0,Unknown,: Give a unitthis turn.(It can move from battlefield to battlefield.)
+"Sett, The Boss",0,0,"Body, Order",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+If a buffed unit you control would die, you may pay,
+exhaust me, and spend its buff to heal it, exhaust it, and
+recall it instead.(Send it to base. This isn't a move.)When you conquer, ready me."
+"Sett, The Boss",0,0,"Body, Order",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+If a buffed unit you control would die, you may pay,
+exhaust me, and spend its buff to heal it, exhaust it, and
+recall it instead.(Send it to base. This isn't a move.)When you conquer, ready me."
+Buff,0,0,,1,Unknown,A unit may have no more than one buff at a time.
+"Annie, Fiery",5,1,Fury,4,Unknown,Your spells and abilities deal 1 Bonus Damage.(Each instance of damage they deal is increased by 1.)
+Firestorm,6,1,Fury,0,Spell,Deal 3 to all enemy units at a battlefield.
+Incinerate,2,0,Fury,0,Spell,(play on your turn or in showdowns.)Deal 2 to a unit at a battlefield.
+"Master Yi, Meditative",5,1,Calm,4,Unknown,"While you have 8+ runes, I have +4."
+Zephyr Sage,6,1,Calm,6,Unit,(+1while I'm a defender.)
+"Lux, Illuminated",6,1,Mind,5,Unknown,"When you play a spell that costsor more, give me +3this turn."
+"Garen, Rugged",6,1,Body,5,Unknown,",(+2while I'm an attacker or defender.)"
+Gentlemen's Duel,6,1,Body,0,Spell,"(Play on your turn or in showdowns.)Give a friendly unit +3this turn. Then, choose an enemy unit. They deal damage equal to their Mights to each other."
+"Master Yi, Honed",7,1,Body,6,Unknown,(I can move from battlefield to battlefield.)I enter ready.
+"Annie, Stubborn",4,1,Chaos,3,Unknown,"When you play me, return a spell from your trash to your hand."
+Flash,2,0,Chaos,0,Spell,"(Play at any time, even before spells and abilities resolve.)Move up to 2 friendly units to base."
+Blast of Power,6,1,Order,0,Spell,(Play on your turn or in showdowns.)Kill a unit at a battlefield.
+"Garen, Commander",6,1,Order,5,Unknown,Other friendly units have +1here.
+"Lux, Crownguard",4,0,Order,2,Unknown,:-Use only to play spells.(Abilities that add resources can't be reacted to.)
+Recruit the Vanguard,6,0,Order,0,Spell,(Play on your turn or in showdowns.)Play four 1Recruit unit tokens.(They can be played to your base or to battlefields you control.)
+Vanguard Attendant,6,1,Order,5,Unit,I enter ready.
+"Annie, Dark Child",0,0,"Fury, Chaos",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+At the end of your turn, ready up to 2 runes."
+Tibbers,8,2,"Fury, Chaos",7,Unknown,"When you play me, deal 3 damage to all units at battlefields."
+"Master Yi, Wuju Bladesman",0,0,"Body, Calm",0,Unknown,"While a friendly unit defends alone, it gets +2."
+Highlander,4,0,"Body, Calm",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play any time, even before spells and abilities
+resolve.)Choose a friendly unit. The next time it dies this turn, heal
+it, exhaust it, and recall it instead.(Send it to base. This
+isn't a move.)"
+"Lux, Lady of Luminosity",0,0,"Order, Mind",0,Unknown,"When you play a spell that costsor more, draw 1."
+Final Spark,8,0,"Order, Mind",0,Unknown,(Play on your turn or in showdowns.)Deal 8 to a unit.
+"Garen, Might of Demacia",0,0,"Body, Order",0,Unknown,"When you conquer, if you have 4+ units at that battlefield, draw 2."
+Decisive Strike,5,1,"Body, Order",0,Unknown,(Play on your turn or in showdowns.)Give friendly units +2this turn.
+Against the Odds,2,0,Fury,0,Spell,"(Play at any time, even before spels and abilities resolve.)Give a friendly unit at a battlefiled +2this turn for each enemy unit there."
+Armed Assailant,6,1,Fury,6,Unit,"(You may payas an additional cost to have me enter ready.)(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)"
+Blood Rush,1,0,Fury,0,Spell,𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play on your turn or in showdowns.)(You may pay the additional cost to repeat this spell's effect.)Give a unitthis turn.(+2while it's an attacker.)
+Bushwhack,2,1,Fury,0,Spell,(Hide now forto react with later for.)Friendly units enter ready this turn. Play a Gold gear token exhausted.
+Detonate,1,1,Fury,0,Spell,Kill a gear. Its controller draws 2.
+Eager Drakehound,3,1,Fury,3,Unit,I enter ready.
+Gem Jammer,2,0,Fury,2,Unit,"When you play me, give a unitthis turn. It can move from battlefield to battlefield.)"
+Sentinel Adept,3,0,Fury,3,Unit,"(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)"
+Serrated Dirk,1,0,Fury,0,Gear,"(: Attach this to a unit you control.)(+2while I'm an attacker.
++0"
+Void Drone,3,0,Fury,3,Unit,I costless to play from anywhere other than your hand.
+Angle Shot,2,0,Fury,0,Spell,"(Play any time, even before spells and abilities resolve.)Choose a unit and an Equipment with the same controller. Attach that Equipment to that unit or detach that Equipment from that unit. Draw 1."
+Battering Ram,5,0,Fury,5,Unit,"I costless for each card you've played this turn, to a minimum of."
+Blast Corps Cadet,2,0,Fury,2,Unit,"You may payas an additional cost to play me.
+When you play me, if you paid the additional cost, deal 2 to a unit at a battlefield."
+Minotaur Reckoner,5,0,Fury,5,Unit,Units can't move to base.
+Perched Grimwyrm,4,0,Fury,5,Unit,Play me only to a battlefield you conquered this turn.(You can't play me anywhere else.)
+Recurve Bow,2,0,Fury,0,Gear,"(: Attach this to a unit you control.)When I attack or defend, deal 2 to an enemy unit here.
++0"
+Sudden Storm,3,0,Fury,0,Spell,"(Hide now forto react with later for.)(Play on your turn or in showdowns.)Deal 2 to a unit at a battlefield. If it's attacking, deal 4 to it instead."
+Void Hatchling,2,0,Fury,2,Unit,"If you would reveal cards from a deck, look at the top card first. You may recycle it. Then reveal those cards."
+Assembly Rig,4,0,Fury,0,Gear,", Recycle a unit from your trash,: Play a 3  Mech unit token to your base."
+"Draven, Vanquisher",4,0,Fury,4,Unknown,"When I win a combat, play a Gold gear token exhausted.
+When I attack or defend, you may pay. If you do, give me +2this turn."
+"Draven, Vanquisher",4,0,Fury,4,Unknown,"When I win a combat, play a Gold gear token exhausted.
+When I attack or defend, you may pay. If you do, give me +2this turn."
+Ferrous Forerunner,6,1,Fury,6,Unit,"— Play two 3Mech unit tokens to your base.(When I die, get the effect.)"
+Long Sword,2,1,Fury,0,Gear,"(This has. When you play it, attach it to a unit you control.)(: Attach this to a unit you control.)+2"
+Piercing Light,2,1,Fury,0,Spell,"(You may pay the additional cost to repeat this spell's effect.)Deal 2 to a unit at a battlefield, then deal 2 to up to one other unit."
+"Rell, Magnetic",4,0,Fury,4,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(I must be assigned combat damage first.)When I attack, you may play an Equipment with Energy cost no more than, ignoring its cost. If you do, then do this: Attach it to me."
+"Rengar, Pouncing",3,1,Fury,3,Unknown,"(Play any time, even before spells and abilities resolve, including to a battlefield you control.)(+2while I'm an attacker)I can be played to a battlefield you're attacking."
+"Rumble, Hotheaded",4,0,Fury,4,Unknown,"Your Mechs each have(+1while we're attackers.)When I conquer, you may recycle another friendly unit to play a Mech from your trash. Reduce its Energy cost by the Might of the unit you recycled."
+"Rumble, Hotheaded",4,0,Fury,4,Unknown,"Your Mechs each have(+1while we're attackers.)When I conquer, you may recycle another friendly unit to play a Mech from your trash. Reduce its Energy cost by the Might of the unit you recycled."
+Dunebreaker,7,1,Fury,7,Unit,"If you have two or fewer cards in your hand, I enter ready.
+When I hold, draw 2."
+"Lucian, Gunslinger",3,0,Fury,2,Unknown,"(+1while I'm an attacker.)When I attack, deal damage equal to myto an enemy unit here."
+"Lucian, Gunslinger",3,0,Fury,2,Unknown,"(+1while I'm an attacker.)When I attack, deal damage equal to myto an enemy unit here."
+"Rek'Sai, Breacher",3,0,Fury,3,Unknown,(You may payas an additional cost to have me enter ready.)(+1while I'm an attacker.)Friendly units played from anywhere other than a player's hand have
+"Rek'Sai, Breacher",3,0,Fury,3,Unknown,(You may payas an additional cost to have me enter ready.)(+1while I'm an attacker.)Friendly units played from anywhere other than a player's hand have
+Skyfall of Areion,3,0,Fury,0,Gear,"(: Attach this to a unit you control.)My hold effects are also conquer effects, and vice versa.
++2"
+Desert's Call,2,0,Calm,0,Spell,(You may pay the additional cost to repeat this spell's effect.)Play a 2Sand Soldier unit token.
+Disarming Rake,3,1,Calm,2,Unit,"When you play me, you may kill a gear."
+Doran's Shield,1,0,Calm,0,Gear,"(: Attach this to a unit you control.), +1"
+Feral Strength,2,0,Calm,0,Spell,"(Play any time, even before spells and abilities resolve.)[Repeat 2](You may pay the additional cost to repeat this spell's effect.)Give a unit +2this turn."
+Guardian of the Passage,6,0,Calm,6,Unit,"When I hold, you may return a unit or gear from your trash to your hand."
+Lonely Poro,2,0,Calm,2,Unit,"— If I died alone, draw 1.(When I die, get the effect. I'm alone if there are no other friendly units here.)"
+Navori Scout,4,0,Calm,4,Unit,(Opponents must payto choose me with a spell or ability.)
+Ribbon Dancer,3,0,Calm,3,Unit,"When I move to a battlefield, give another friendly unit +1this turn."
+Royal Entourage,3,1,Calm,4,Unit,"When you play me, ready or exhaust a legend."
+Thwonk!,2,0,Calm,0,Spell,(Play on your turn or in showdowns.)(You may pay the additional cost to repeat this spell's effect.)Stun an attacking unit.(It doesn't deal combat damage this turn.)
+Apprentice Smith,2,0,Calm,2,Unit,"When I move, reveal the top card of your Main Deck. If it's a gear, draw it. Otherwise, recycle it."
+Brutalizer,2,0,Calm,0,Gear,"(: Attach this to a unit you control.)If this was attached to me this turn, I have an additional 2+1"
+Emperor's Divide,2,0,Calm,0,Spell,(Hide now forto react with later for.)(Play on your turn or in showdowns.)Move any number of friendly units at a battlefield to their base.
+Legion Quartermaster,3,0,Calm,4,Unit,"As an additional cost to play me, return a friendly gear to its owner's hand."
+Not So Fast,2,1,Calm,0,Spell,"(Play any time, even before spells and abilities resolve.)Counter an enemy spell or ability that chooses a friendly unit or gear."
+Poro Snax,1,1,Calm,0,Gear,"When you play this, draw 1.,, Kill this: Draw 1."
+Simian Ancestor,5,1,Calm,5,Unit,"When you buff me, ready me."
+Stellacorn Herder,4,0,Calm,3,Unit,"When i move, draw 1."
+"Aphelios, Exalted",4,1,Calm,4,Unknown,"When you attach an Equipment to me, choose one that hasn't been chosen this turn —
+- Ready 2 runes.
+- Channel 1 rune exhausted.
+- Buff a friendly unit."
+"Azir, Ascendant",6,1,Calm,6,Unknown,":— Choose a unit you control. Move me to its location and it to my original location. If it's equipped, you may attach one of its Equipment to me. Use only once per turn."
+"Azir, Ascendant",6,1,Calm,6,Unknown,":— Choose a unit you control. Move me to its location and it to my original location. If it's equipped, you may attach one of its Equipment to me. Use only once per turn."
+Guardian Angel,2,0,Calm,0,Gear,"(: Attach this to a unit you control.)If I would die, kill Guardian Angel instead. Heal me, Exhaust me, and recall me.
++1"
+Heart of Dark Ice,3,1,Calm,0,Gear,: Give a unit +3this turn.
+"Janna, Savior",3,1,Calm,3,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play any time, even before spells and abilities resolve, including to a battlefield you control.)When you play me, heal your units here, then move up to one enemy unit from here to its base."
+"Jax, Unmatched",5,1,Calm,5,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Opponents must payto choose me with a spell or ability.)Your Equipment everywhere have.(Each gains. When you play it, attach it to a unit you control.)"
+"Jax, Unmatched",5,1,Calm,5,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Opponents must payto choose me with a spell or ability.)Your Equipment everywhere have.(Each gains. When you play it, attach it to a unit you control.)"
+Needlessly Large Yordle,10,3,Calm,5,Unit,(+5while I'm a defender.)(I must be assigned combat damage first.)I costless for each point you scored from holding this turn.
+Sterak's Gage,3,2,Calm,0,Gear,"(This has. When you play it, attach it to a unit you control.)[Equip Calm](: Attach this to a unit you control.)+3"
+"Irelia, Fervent",5,0,Calm,4,Unknown,"(Opponents must payto choose me with a spell or ability.)When you choose or ready me, give me +1this turn."
+"Irelia, Fervent",5,0,Calm,4,Unknown,"(Opponents must payto choose me with a spell or ability.)When you choose or ready me, give me +1this turn."
+"Ornn, Blacksmith",5,1,Calm,5,Unknown,"When you play me or when I hold, look at the top 4 cards of your Main Deck. You may reveal a gear from among them and draw it. Then recycle the rest."
+"Ornn, Blacksmith",5,1,Calm,5,Unknown,"When you play me or when I hold, look at the top 4 cards of your Main Deck. You may reveal a gear from among them and draw it. Then recycle the rest."
+Svellsongur,3,1,Calm,0,Gear,"(: Attach this to a unit you control.)As this is attached to a unit, copy that unit's text to this Equipment's effect text for as long as this is attached to it."
+Tianna Crownguard,7,2,Calm,4,Unit,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Opponents must payto choose me with a spell or ability.)While I'm at a battlefield, opponents can't gain points."
+Aspiring Engineer,3,1,Mind,3,Unit,"When you play me, return a gear from your trash to your hand."
+Bubble Bot,3,0,Mind,3,Unit,"When you play me, ready another friendly Mech."
+Chemtech Cask,1,0,Mind,0,Gear,"When you play a spell on an opponent's turn, you may exhaust me to play a Gold gear token exhausted."
+Cloth Armor,1,0,Mind,0,Gear,"(This has. When you play it, attach it to a unit you control.)(: Attach this to a unit you control.)(+2while I'm a defender.)+0"
+Forecaster,2,0,Mind,2,Unit,"Your Mechs have.(When you play us, look at the top card of your Main Deck. You may recycle it.)"
+Frigid Touch,2,0,Mind,0,Spell,"(Play any time, even before spells and abilities resolve.)(You may pay the additional cost to repeat this spell's effect.)Give a unit -2this turn."
+Frostcoat Cub,3,0,Mind,3,Unit,"You may payas an additional cost to play me.
+When you play me, if you paid the additional cost, give a unit -2  this turn."
+Gearhead,5,0,Mind,3,Unit,(You may payas an additional cost to have me enter ready.)Each Equipment attached to me gives double its base Might bonus.
+Plundering Poro,2,0,Mind,2,Unit,"When I conquer, play a Gold gear token exhausted."
+Wages of Pain,3,0,Mind,0,Spell,(Hide now forto react with later for.)(Play on your turn or in showdowns.)Deal 3 to a unit at a battlefield. Play a Gold gear token exhausted.
+Breakneck Mech,8,2,Mind,7,Unit,Your Mechs haveand.(Opponents must payto choose us with a spell or ability. We can move from battlefield to battlefield.)I enter ready if you control another Mech.
+Dropboarder,4,0,Mind,4,Unit,"When you play me, if you control two or more gear, ready me."
+Experimental Hexplate,1,0,Mind,0,Gear,"(: Attach this to a unit you control.)I am a Mech.
++1"
+Pickpocket,3,0,Mind,3,Unit,"When you play me, you may kill a gear with Energy cost no more than. If you do, play a Gold gear token exhausted."
+Prize of Progress,4,1,Mind,3,Unit,"When you use an activated ability of a gear, give me +1this turn."
+Production Surge,4,1,Mind,0,Spell,"This costsless if you control a Mech. 
+Play a 3Mech unit token to your base.
+Draw 1."
+Rocket Barrage,4,1,Mind,0,Spell,"(You may pay the additional cost to repeat this spell's effect, and may make different choices.)Choose one —
+- Deal 4 to a unit in a base.
+- Kill a gear."
+Temporal Portal,3,0,Mind,0,Gear,",: Give the next spell you play this turnequal to its cost.(You may pay the additional cost to repeat the spell's effect.)"
+"Bard, Mercurial",4,1,Mind,4,Unknown,"You may exhaust your legend as an additional cost to play me. 
+
+When you play me, if you paid the additional cost, move any number of your units to an open battlefield."
+Bellows Breath,1,1,Mind,0,Spell,(Play on your turn or in showdowns.)(You may pay the additional cost to repeat this spell's effect.)Deal 1 to up to three units at the same location.
+Card Sharp,3,0,Mind,3,Unit,"When you play me, you and each opponent may play a Gold gear token exhausted. For each opponent who did, you play a Gold gear token exhausted."
+"Ezreal, Dashing",4,1,Mind,3,Unknown,"When I attack or defend, deal damage equal to my Might to an enemy unit here.
+I don't deal combat damage.:— Move me to your base."
+"Ezreal, Dashing",4,1,Mind,3,Unknown,"When I attack or defend, deal damage equal to my Might to an enemy unit here.
+I don't deal combat damage.:— Move me to your base."
+Hextech Anomaly,3,1,Mind,0,Gear,:— Pay any amount oftothat much Energy.(Abilities that add resources can't be reacted to.)
+"Jayce, Man of Progress",4,0,Mind,4,Unknown,"When you play me, you may kill a friendly gear. If you do, you may play a gear with Energy cost no more thanfrom hand this turn, ignoring its Energy cost.(You must still pay its Power cost.)"
+"Ornn, Forge God",6,0,Mind,4,Unknown,"(Opponents must payto choose me with a spell or ability.)(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)I have +1for each friendly gear."
+"Ornn, Forge God",6,0,Mind,4,Unknown,"(Opponents must payto choose me with a spell or ability.)(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)I have +1for each friendly gear."
+World Atlas,3,0,Mind,0,Gear,"(: Attach this to a unit you control.)When I hold, play two Gold Gear tokens exhausted.
++2"
+Premonition,2,3,Mind,0,Spell,"(Play any time, even before spells and abilities resolve.)Draw 3."
+"Renata Glasc, Mastermind",5,0,Mind,4,Unknown,": Draw 1.,: Score 1 point.
+Use my abilities only while I'm at a battlefield."
+"Renata Glasc, Mastermind",5,0,Mind,4,Unknown,": Draw 1.,: Score 1 point.
+Use my abilities only while I'm at a battlefield."
+"Rumble, Scrapper",5,1,Mind,4,Unknown,"Your Mechs have +1(including me).
+When I hold, play a 3Mech unit token to your base."
+"Rumble, Scrapper",5,1,Mind,4,Unknown,"Your Mechs have +1(including me).
+When I hold, play a 3Mech unit token to your base."
+The Zero Drive,3,0,Mind,0,Gear,"(: Attach this to a unit you control.), Banish this: Play all units banished with this, ignoring their costs.(Use only if unattached.)— Banish me.(When I die, get the effect.)+2"
+Buhru Captain,3,1,Body,3,Unit,"When you play me, you may draw 1 or buff me.(To buff a unit, give it  +1buff if it doesn't already have one.)"
+Combat Chef,5,0,Body,5,Unit,"(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)"
+Dauntless Vanguard,4,1,Body,4,Unit,You may play me to an occupied enemy battlefield.
+Direwing,7,0,Body,7,Unit,I enter ready if you control another Dragon.
+Doran's Blade,2,0,Body,0,Gear,(: Attach this to a unit you control.)+2
+Laurent Bladekeeper,3,0,Body,3,Unit,(I can move from battlefield to battlefield.)
+Punch First,1,2,Body,0,Spell,(Play on your turn or in showdowns.)Give a unit +5this turn.
+Sea Monkey,2,0,Body,2,Unit,"You may payas an additional cost to play me.
+When you play me, if you paid the additional cost, buff me.(Give me a +1buff if I don't already have one.)"
+Veteran poro,2,0,Body,2,Unit,"(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)"
+Yordle Explorer,4,0,Body,4,Unit,"When you play a card with Power costor more, draw 1."
+Fae Dragon,7,1,Body,7,Unit,"When you play me, buff up to four friendly units.(Give each a +1buff if it doesn't have one.)When you spend a buff, play a Gold gear token exhausted."
+Hexdrinker,2,0,Body,0,Gear,(: Attach this to a unit you control.)(Opponents must payto choose me with a spell or ability.)+1
+Jaull-Fish,7,2,Body,6,Unit,(You may payas an additional cost to have me enter ready.)I costless for each of yourunits.(A unit is Mighty while it has 5+.)
+Petricite Monument,2,0,Body,0,Gear,"(Kill this at the start of its controller's Beginning Phase, before scoring.)Friendly units have.(Opponents must payto choose them with a spell or ability.)"
+Ruin Runner,6,0,Body,5,Unit,I can't be chosen by enemy spells and abilities.
+Show of Strength,2,1,Body,0,Spell,"(Play any time, even before spells and abilities resolve.)Draw 1 for each of yourunits.(A unit is Mighty while it has 5+.)"
+Strike Down,3,1,Body,0,Spell,Choose an equipped friendly unit. It deals damage equal to its Might to an enemy unit. Then detach an Equipment from it.
+Warmog's Armor,1,0,Body,0,Gear,"(: Attach this to a unit you control.)When I conquer, buff me.(If I don't have a buff, I get a +1buff.)+1"
+"Akshan, Mischievous",4,0,Body,4,Unknown,"You may payas an additional cost to play me.
+When you play me, if you paid the additional cost, move an enemy gear to your base. You control it until I leave the board. If it's an Equipment, attach it to me."
+"Fiora, Peerless",3,1,Body,3,Unknown,"When I attack or defend one on one, double my Might this combat."
+"Fiora, Peerless",3,1,Body,3,Unknown,"When I attack or defend one on one, double my Might this combat."
+Here to Help,2,1,Body,0,Spell,"(Hide now forto react with later for.)(Play on your turn or in showdowns.)You may play a unit from hand to a battlefield you control, reducing its cost by."
+Kato the Arm,4,1,Body,3,Unit,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Opponents must payto choose me with a spell or ability.)When I move to a battlefield, give another friendly unit my keywords and +equal to my Might this turn."
+"Lucian, Merciless",3,0,Body,3,Unknown,"(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)The first time I conquer each turn, ready me."
+"Lucian, Merciless",3,0,Body,3,Unknown,"(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)The first time I conquer each turn, ready me."
+Marching Orders,3,0,Body,0,Spell,(Play on your turn or in showdowns.)(You may pay the additional cost to repeat this spell's effect.)Choose a friendly unit anywhere and an enemy unit at a battlefield. They deal damage equal to their Mights to each other.
+Trinity Force,4,0,Body,0,Gear,"(: Attach this to a unit you control.)When I hold, score 1 point. +2"
+"Yone, Blademaster",5,1,Body,5,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)When I conquer a battlefield that was uncontrolled, deal damage equal to my Might to an enemy unit in a base."
+Ancient Henge,2,1,Body,0,Gear,:— Pay any amount of Energy tothat much.(Abilities that add resources can't be reacted to.)
+Boneshiver,3,0,Body,0,Gear,"(: Attach this to a unit you control.)When i conquer, channel 1 rune exhausted.
++2"
+"Jax, Unrelenting",4,1,Body,3,Unknown,"(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)When you attach an Equipment to me, you may payto draw 1."
+"Jax, Unrelenting",4,1,Body,3,Unknown,"(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)When you attach an Equipment to me, you may payto draw 1."
+"Sivir, Ambitious",6,3,Body,7,Unknown,"(Opponents must payto choose me with a spell or Ability.)When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you may deal that much to an enemy unit."
+"Sivir, Ambitious",6,3,Body,7,Unknown,"(Opponents must payto choose me with a spell or Ability.)When I conquer after an attack, if you assigned 5 or more excess damage to enemy units, you may deal that much to an enemy unit."
+Black Market Broker,3,0,Chaos,3,Unit,"When you play a card from face down, play a Gold gear token exhausted."
+Called Shot,0,1,Chaos,0,Spell,(Play on your turn or in showdowns.)(You may pay the additional cost to repeat this spell's effect.)Look at the top 2 cards of your Main Deck. Draw one and recycle the other.
+Corrupt Enforcer,3,1,Chaos,4,Unit,"When I move to a battlefield, discard 1.
+When I win a combat, draw 1."
+Doran's Ring,1,0,Chaos,0,Gear,"(: Attach this to a unit you control.)-.
+
+When I conquer, discard 1, then draw 1.
++1"
+Fae Porter,4,0,Chaos,4,Unit,"When I move to a battlefield, you may payto move a unit you control to the same battlefield."
+Loyal Pup,3,0,Chaos,3,Unit,"When you defend at a battlefield, you may move me there."
+Master Bingwen,6,0,Chaos,6,Unit,"(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)"
+Overzealous Fan,2,0,Chaos,2,Unit,"When I defend, you may kill me to move an attacking unit to its base."
+Temptation,2,0,Chaos,0,Spell,(You may pay the additional cost to repeat this spell's effect.)Move an enemy unit to a location where there's a unit with the same controller.
+Treasure Hunter,2,0,Chaos,1,Unit,"When I move, play a Gold gear token exhausted."
+Ancient Warmonger,5,0,Chaos,4,Unit,(You may payas an additional cost to have me enter ready.)I haveequal to the number of enemy units here.(+1while I'm an attacker for each instance of Assault.)
+Beast Below,7,2,Chaos,8,Unit,"When you play me, return another friendly unit and an enemy unit to their owners' hands."
+Boots of Swiftness,3,0,Chaos,0,Gear,(: Attach this to a unit you control.)(I can move from battlefield to battlefield.)+2
+Cull,1,0,Chaos,0,Gear,"(: Attach this to a unit you control.)When I conquer, play a Gold gear token exhausted.
++1"
+Factory Recall,1,0,Chaos,0,Spell,(Play on your turn or in showdowns.)Return a gear to its owner's hand.
+Hard Bargain,2,0,Chaos,0,Spell,"(Play any time, even before spells and abilities resolve.)(You may pay the additional cost to repeat this spell's effect.)Counter a spell unless its controller pays."
+Harpoon Squad,4,0,Chaos,4,Unit,"When I move from a battlefield, give me +2this turn."
+Windsinger,2,0,Chaos,1,Unit,"Hidden(Hide now forto react with later for.)When you play me, you may return another unit at a battlefield with 3or less to its owner's hand."
+Edge of Night,3,0,Chaos,0,Gear,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Hide now forto react with later for.)When you play this from face down, attach it to a unit you control(here).(: Attach this to a unit you control.)+2."
+"Fizz, Trickster",3,1,Chaos,3,Unknown,"When you play me, you may play a spell from your trash with Energy cost no more than, ignoring its Energy cost. Recycle that spell after you play it.(You must still pay its Power cost.)"
+"Irelia, Graceful",4,1,Chaos,4,Unknown,Your spells that choose me costorless.
+"Irelia, Graceful",4,1,Chaos,4,Unknown,Your spells that choose me costorless.
+Jae Medarda,5,2,Chaos,5,Unit,"When you choose me with a spell, draw 1."
+"Sivir, Mercenary",4,1,Chaos,4,Unknown,"(You may payas an additional cost to have me enter ready.)If you've spent at leastthis turn, I have +2and.(I can move from battlefield to battlefield.)"
+"Sivir, Mercenary",4,1,Chaos,4,Unknown,"(You may payas an additional cost to have me enter ready.)If you've spent at leastthis turn, I have +2and.(I can move from battlefield to battlefield.)"
+Spirit Wheel,2,0,Chaos,0,Gear,"When you choose a friendly unit, you may payand exhaust this to draw 1."
+Switcheroo,2,2,Chaos,0,Spell,(Hide now forto react with later for.)(Play on your turn or in showdowns.)Swap the Might of two units at the same battlefield this turn.
+"Vex, Cheerless",5,1,Chaos,5,Unknown,"While I'm in combat, friendly spells costless to a minimum of, and enemy spells costmore."
+Downwell,8,2,Chaos,0,Spell,Return all units and gear to their owners' hands.
+"Draven, Audacious",6,1,Chaos,6,Unknown,"(Opponents must payto choose me with a spell or ability.)The first time I win a combat each turn, you score 1 point.
+When I die in combat, choose an opponent. They score 1 point."
+"Draven, Audacious",6,1,Chaos,6,Unknown,"(Opponents must payto choose me with a spell or ability.)The first time I win a combat each turn, you score 1 point.
+When I die in combat, choose an opponent. They score 1 point."
+"Ezreal, Prodigy",3,1,Chaos,3,Unknown,"When you play me, discard 1, then draw 2.
+Optional additional costs you pay costorless."
+"Ezreal, Prodigy",3,1,Chaos,3,Unknown,"When you play me, discard 1, then draw 2.
+Optional additional costs you pay costorless."
+Last Rites,3,0,Chaos,0,Gear,"— [Chos], Recycle 2 cards from your trash(Pay the cost: Attach this to a unit you control.)When I conquer or hold, you may play a unit from your trash.(you still pay its costs.)+2"
+Bonds of Strength,2,0,Order,0,Spell,"(Play any time, even before spells and abilities resolve.)(You may pay the additional cost to repear this spell's effect.)Give two friendly units each +1"
+Eminent Benefactor,6,0,Order,5,Unit,"When I hold, play two Gold gear tokens exhausted."
+Eye of the Herald,1,0,Order,0,Gear,"(: Attach this to a unit you control.)When I move, play a 1Recruit unit token here.
++0"
+Guards!,3,0,Order,0,Spell,(Hide now forto react with later for.)Play a 2Sand Soldier unit token. You may payto ready it.
+Honest Broker,2,0,Order,2,Unit,"— Play a Gold gear token exhausted.(When I die, get the effect.)"
+Laurent Duelist,4,0,Order,3,Unit,(+2while I'm an attacker.)
+Royal Guard,4,0,Order,2,Unit,"When you play me, play a 2Sand Soldier unit token here."
+Sandshifter,5,2,Order,6,Unit,"When you play me, kill an enemy unit with 3or less."
+Trusty Ramhound,2,0,Order,2,Unit,"While you have another unit here, I have +1."
+Zaun Punk,3,0,Order,3,Unit,"You may kill a friendly gear as an additional cost to play me.
+When you play me, if you paid the additional cost, kill a gear."
+B.F. Sword,4,0,Order,0,Gear,(: Attach this to a unit you control.)+3
+Blood Money,2,0,Order,0,Spell,"(Play on your turn or in showdowns.)Kill a unit at a battlefield with 2or less. If it was an enemy unit, play a Gold gear token exhausted. If it was a friendly unit, play two Gold gear tokens exhausted."
+Deathgrip,2,0,Order,0,Spell,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Play any time, even before spells and abilities resolve.)Kill a friendly unit. If you do, give +equal to its Might to another friendly unit this turn.
+Draw 1."
+Drag Under,5,1,Order,0,Spell,"(Play on your turn or in showdowns.)I costless to play from anywhere other than your hand.
+Kill a unit at a battlefield."
+Glasc Mixologist,5,1,Order,5,Unit,"— You may play a unit with cost no more thanand no more thanfrom your trash, ignoring its cost.(When I die, get the effect.)"
+Rally the Troops,2,0,Order,0,Spell,"(Play on your turn or in showdowns.)When a friendly unit is played this turn, buff it.(If it doesn't have a buff, it gets a +1buff.)Draw 1."
+Unsung Hero,2,0,Order,2,Unit,"— If I was, draw 2.(When I die, get the effect. I'm Mighty while I have 5+.)"
+Vanguard Armory,7,1,Order,0,Gear,: Play three 1Recruit unit tokens.(You may play them to different locations.)
+Altar of Memories,2,0,Order,0,Gear,"When a friendly unit dies, you may exhaust me to draw 1, then put a card from your hand on the top or bottom of your Main Deck."
+"Rek'Sai, Swarm Queen",5,1,Order,5,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When I attack, you may reveal the top 2 cards of your Main Deck. You may banish one, then play it. If it is a unit, you may play it here. Recycle the rest."
+"Rek'Sai, Swarm Queen",5,1,Order,5,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When I attack, you may reveal the top 2 cards of your Main Deck. You may banish one, then play it. If it is a unit, you may play it here. Recycle the rest."
+"Renata Glasc, Industrialist",4,1,Order,4,Unknown,Your tokens enter ready.
+"Renata Glasc, Industrialist",4,1,Order,4,Unknown,Your tokens enter ready.
+Sacred Shears,2,1,Order,0,Gear,"(: Attach this to a unit you control.)— Draw 1.(When I die, get the effect.)+1"
+"Soraka, Wanderer",4,1,Order,4,Unknown,"I must be assigned combat damage last.
+If another unit you control here would die, if it has less Might than me, instead heal it, exhaust it, and recall it.(Send it to base. This isn't a move.)"
+Trove Golem,8,2,Order,9,Unit,"When you play me, play four Gold gear tokens exhausted."
+Undertitan,6,1,Order,5,Unit,"When you play me, give your other units +2this turn.
+As I'm revealed from your deck,."
+"Xin Zhao, Vigilant",3,1,Order,4,Unit,(I must be assigned combat damage first.)I enter ready if you have two or more other units in your base.
+"Azir, Sovereign",4,0,Order,4,Unknown,"(You may payas an additional cost to have me enter ready.)When I attack, you may move any number of your token units to this battlefield."
+"Azir, Sovereign",4,0,Order,4,Unknown,"(You may payas an additional cost to have me enter ready.)When I attack, you may move any number of your token units to this battlefield."
+Blade of the Ruined King,3,1,Order,0,Gear,"—, Kill a friendly unit(Pay the cost: Attach this to a unit you control.)+4"
+Corina Veraza,7,1,Order,6,Unit,"(You may payas an additional cost to have me enter ready.)When I move to a battlefield, play three 1Recruit unit tokens here."
+"Fiora, Worthy",3,0,Order,3,Unknown,"When a unit you control becomes, you may payto ready it.(A unit is Mighty while it has 5+.)"
+"Fiora, Worthy",3,0,Order,3,Unknown,"When a unit you control becomes, you may payto ready it.(A unit is Mighty while it has 5+.)"
+"Rumble, Mechanized Menace",0,0,"Fury, Mind",0,Unknown,Your Mechs have.(+1while they're defenders.)
+Danger Zone,1,1,"Fury, Mind",0,Unknown,"(Play any time, even before spells and abilities resolve.)(You may pay the additional cost to repeat this spell's effect.)Give your Mechs +1this turn."
+"Lucian, Purifier",0,0,"Body, Fury",0,Unknown,Your Equipment each give. +1while equipped unit is an attacker.)
+Relentless Pursuit,2,1,"Body, Fury",0,Unknown,"(Play on your turn or in showdowns.)Move a friendly unit. You may attach an Equipment with the same controller to it. This turn, that unit has ""When I conquer, you may move me to my base."""
+"Draven, Glorious Executioner",0,0,"Fury, Chaos",0,Unknown,"When you win a combat, draw 1.(You win if only your units remain after combat.)"
+Spinning Axe,2,1,"Fury, Chaos",0,Unknown,"(This has. When you play it, attach it to a unit you control.)(: Attach this to a unit you control.)(If this is unattached, kill it at the start of its controller's Beginning Phase, before scoring.)+3"
+"Rek'Sai, Void Burrower",0,0,"Fury, Order",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When you conquer, you may exhaust me to reveal the top 2 cards of your Main Deck. You may banish one, then play it. Recycle the rest."
+Void Rush,2,1,"Fury, Order",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Reveal the top 2 cards of your Main Deck. You may banish one, then play it, reducing its cost by. Draw any you didn't banish."
+"Ornn, Fire Below the Mountain",0,0,"Calm, Mind",0,Unknown,:—. Use only to play gear or use gear abilities.(Abilities that add resources can't be reacted to.)
+Forgefire Cape,4,2,"Calm, Mind",0,Unknown,"[Unique](Your deck can only have 1 card with this name.)(: Attach this to a unit you control.)When I attack or defend, deal 2 to all enemy units here.
++3"
+Rabadon's Deathcrown,4,2,"Calm, Mind",0,Unknown,"[Unique](Your deck can have only 1 card with this name.)[Power]([Power]: Attach this to a unit you control.)Your spells and abilities deal 3 Bonus Damage(while this is attached). 
++3 Might"
+Shurelya's Requiem,4,2,"Calm, Mind",0,Unknown,"[Unique](Your deck can have only 1 card with this name.)(: Attach this to a unit you control.)When you play this, ready your units.
+
+
+Your units here have(We can move from battlefield to battlefield.)+2"
+"Jax, Grandmaster at Arms",0,0,"Body, Calm",0,Unknown,",: Attach a detached Equipment you control to a unit you control.: Attach an attached Equipment you control to a unit you control."
+Counter Strike,2,1,"Body, Calm",0,Unknown,"(Play any time, even before spells and abilities resolve.)Choose a unit. The next time that unit would be dealt damage this turn, prevent it. Draw 1"
+"Irelia, Blade Dancer",0,0,"Calm, Chaos",0,Unknown,"When you choose a friendly unit, you may exhaust me and payto ready it.
+When you conquer, you may payto ready me."
+Defiant Dance,1,1,"Calm, Chaos",0,Unknown,"(Play any time, even before spells and abilities resolve.)Give a unit +2this turn and another unit -2this turn."
+"Azir, Emperor of the Sands",0,0,"Calm, Order",0,Unknown,"Your Sand Soldiers have.,: Play a 2Sand Soldier unit token to your base. Use only if you've played an Equipment this turn."
+Arise!,6,1,"Calm, Order",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+Play a 2Sand Soldier unit token for each Equipment you control. Then do this: Ready up to two of them."
+"Ezreal, Prodigal Explorer",0,0,"Mind, Chaos",0,Unknown,:— Draw 1. Use only if you've chosen enemy units and/or gear twice this turn with spells or unit abilities.
+Arcane Shift,3,1,"Mind, Chaos",0,Unknown,"(Play on your turn or in showdowns.)Banish a friendly unit, then its owner plays it, ignoring its cost. Deal 3 to an enemy unit at a battlefield. Banish this."
+"Renata Glasc, Chem-Baroness",0,0,"Order, Mind",0,Unknown,"When you or an ally hold, you may exhaust me to play a Gold gear token exhausted.
+While your score is within 3 points of the Victory Score, your Goldan additional."
+Hostile Takeover,5,2,"Order, Mind",0,Unknown,"(Hide now for [Power] to react with later for.)Take control of an enemy unit at a battlefield. 
+Ready it.(Start a combat if other enemies are there. Otherwise, conquer.)Lose control of that unit and recall it at end of turn.(Send it to base. This isn't a move.)"
+"Sivir, Battle Mistress",0,0,"Body, Chaos",0,Unknown,"When you recycle a rune, you may exhaust me to play a Gold gear token exhausted.
+When one or more enemy units die, ready me."
+On the Hunt,1,2,"Body, Chaos",0,Unknown,Ready your units.
+"Fiora, Grand Duelist",0,0,"Body, Order",0,Unknown,"When one of your units becomes, you may exhaust me to channel 1 rune exhausted.(A unit is Mighty while it has 5+.)"
+Riposte,2,2,"Body, Order",0,Unknown,"(Play any time, even before spells and abilities resolve.)Choose a friendly unit and a spell. Counter that spell and give that unit +equal to that spell's energy cost this turn."
+Emperor's Dais,0,0,,0,Battlefield,"When you conquer here, you may payand return a unit you control here to its owner's hand. If you do, play a 2Sand Soldier unit token here."
+Forge of the Fluft,0,0,,0,Battlefield,"While you control this battlefield, friendly legends have "": Attach an Equipment you control to a unit you control."""
+Forgotten Monument,0,0,,0,Battlefield,Players can't score here until their third turn.
+Hall of Legends,0,0,,0,Battlefield,"When you conquer here, you may payto ready your legend."
+Marai Spire,0,0,,0,Battlefield,"While you control this battlefield, friendlycosts costless."
+Minefield,0,0,,0,Battlefield,"When you conquer here, put the top 2 cards of your Main Deck into your trash."
+Ornn's Forge,0,0,,0,Battlefield,"While you control this battlefield, the first friendly non-token gear played each turn costsless."
+Power Nexus,0,0,,0,Battlefield,"When you hold here, you may payto score 1 point."
+Ravenbloom Conservatory,0,0,,0,Battlefield,"When you defend here, reveal the top card of your Main Deck. If it's a spell, put it in your hand. Otherwise, recycle it."
+Rockfall Path,0,0,,0,Battlefield,Units can't be played here.
+Seat of Power,0,0,,0,Battlefield,"When you conquer here, draw 1 for each other battlefield you or allies control."
+Sunken Temple,0,0,,0,Battlefield,"When you conquer here with one or moreunits, you may payto draw 1."
+The Papertree,0,0,,0,Battlefield,"When you hold here, each player channels 1 rune exhausted."
+Treasure Hoard,0,0,,0,Battlefield,"When you conquer here, you may payto play a Gold gear token exhausted."
+Veiled Temple,0,0,,0,Battlefield,"When you conquer here, you may ready a friendly gear. If it's an equipment, you may detach it."
+Seal of Rage,0,1,Fury,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Vayne, Hunter",4,1,Fury,2,Unknown,"(+3while I'm an attacker.)If an opponent controls a battlefield, I enter ready.
+When I conquer, you may payto return me to my owner's hand."
+"Vayne, Hunter",4,1,Fury,2,Unknown,"(+3while I'm an attacker.)If an opponent controls a battlefield, I enter ready.
+When I conquer, you may payto return me to my owner's hand."
+"Aphelios, Exalted",4,1,Calm,4,Unknown,"When you attach an Equipment to me, choose one that hasn't been chosen this turn —
+- Ready 2 runes.
+- Channel 1 rune exhausted.
+- Buff a friendly unit."
+"Aphelios, Exalted",4,1,Calm,4,Unknown,"When you attach an Equipment to me, choose one that hasn't been chosen this turn —
+- Ready 2 runes.
+- Channel 1 rune exhausted.
+- Buff a friendly unit."
+"Irelia, Fervent",5,0,Calm,4,Unknown,"(Opponents must payto choose me with a spell or ability.)When you choose or ready me, give me +1this turn."
+"Irelia, Fervent",5,0,Calm,4,Unknown,"(Opponents must payto choose me with a spell or ability.)When you choose or ready me, give me +1this turn."
+Seal of Focus,0,1,Calm,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Ahri, Inquisitive",3,1,Mind,3,Unknown,"When I attack or defend, give an enemy unit here -2this turn, to a minimum of 1."
+"Ahri, Inquisitive",3,1,Mind,3,Unknown,"When I attack or defend, give an enemy unit here -2this turn, to a minimum of 1."
+"Bard, Mercurial",4,1,Mind,4,Unknown,"You may exhaust your legend as an additional cost to play me. 
+
+When you play me, if you paid the additional cost, move any number of your units to an open battlefield."
+"Bard, Mercurial",4,1,Mind,4,Unknown,"You may exhaust your legend as an additional cost to play me. 
+
+When you play me, if you paid the additional cost, move any number of your units to an open battlefield."
+Seal of Insight,0,1,Mind,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Teemo, Strategist",2,1,Mind,2,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Hide now forto react with later for.)When I defend, choose an enemy unit here and reveal the
+top 5 cards of your Main Deck. Deal 1 to that unit for each
+card withrevealed this way, then recycle the
+revealed cards."
+"Teemo, Strategist",2,1,Mind,2,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(Hide now forto react with later for.)When I defend, choose an enemy unit here and reveal the
+top 5 cards of your Main Deck. Deal 1 to that unit for each
+card withrevealed this way, then recycle the
+revealed cards."
+Seal of Strength,0,1,Body,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Sett, Brawler",5,1,Body,4,Unknown,"When I'm played and when I conquer, buff me.(If I don't have a buff, I get a +1buff.)Spend my buff: Give me +4this turn."
+"Sett, Brawler",5,1,Body,4,Unknown,"When I'm played and when I conquer, buff me.(If I don't have a buff, I get a +1buff.)Spend my buff: Give me +4this turn."
+"Yone, Blademaster",5,1,Body,5,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)When I conquer a battlefield that was uncontrolled, deal damage equal to my Might to an enemy unit in a base."
+"Yone, Blademaster",5,1,Body,5,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(When you play me, you mayone of your Equipment to me forless, even if it's already attached.)When I conquer a battlefield that was uncontrolled, deal damage equal to my Might to an enemy unit in a base."
+Seal of Discord,0,1,Chaos,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Yasuo, Windrider",5,1,Chaos,4,Unknown,"(I can move from battlefield to battlefield.)The third time I move in a turn, you score 1 point."
+"Yasuo, Windrider",5,1,Chaos,4,Unknown,"(I can move from battlefield to battlefield.)The third time I move in a turn, you score 1 point."
+"Darius, Executioner",6,1,Order,6,Unknown,"- When you play me, ready me.(Get the effect if you've played another card this turn)Other friendly units have +1here."
+"Darius, Executioner",6,1,Order,6,Unknown,"- When you play me, ready me.(Get the effect if you've played another card this turn)Other friendly units have +1here."
+"Karma, Channeler",6,1,Order,6,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(When you play me, look at the top card of your
+Main Deck. You may recycle it.)When you recycle one or more cards to your Main Deck, buff a friendly unit.(If it doesn't have a buff, it gets a +1buff. Runes aren't cards.)"
+"Karma, Channeler",6,1,Order,6,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗢𝗿𝗶𝗴𝗶𝗻𝘀 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:(When you play me, look at the top card of your
+Main Deck. You may recycle it.)When you recycle one or more cards to your Main Deck, buff a friendly unit.(If it doesn't have a buff, it gets a +1buff. Runes aren't cards.)"
+Seal of Unity,0,1,Order,0,Gear,:-.(Abilities that add resources can't be reacted to.)
+"Soraka, Wanderer",4,1,Order,4,Unknown,"I must be assigned combat damage last.
+If another unit you control here would die, if it has less Might than me, instead heal it, exhaust it, and recall it.(Send it to base. This isn't a move.)"
+"Soraka, Wanderer",4,1,Order,4,Unknown,"I must be assigned combat damage last.
+If another unit you control here would die, if it has less Might than me, instead heal it, exhaust it, and recall it.(Send it to base. This isn't a move.)"
+"Rumble, Mechanized Menace",0,0,"Fury, Mind",0,Unknown,Your Mechs have.(+1while they're defenders.)
+"Lucian, Purifier",0,0,"Body, Fury",0,Unknown,Your Equipment each give. +1while equipped unit is an attacker.)
+"Draven, Glorious Executioner",0,0,"Fury, Chaos",0,Unknown,"When you win a combat, draw 1.(You win if only your units remain after combat.)"
+"Rek'Sai, Void Burrower",0,0,"Fury, Order",0,Unknown,"𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮 𝗧𝗲𝘅𝘁 - 𝗙𝗿𝗼𝗺 𝗦𝗽𝗶𝗿𝗶𝘁𝗳𝗼𝗿𝗴𝗲𝗱 𝗖𝗮𝗿𝗱 𝗘𝗿𝗿𝗮𝘁𝗮:
+When you conquer, you may exhaust me to reveal the top 2 cards of your Main Deck. You may banish one, then play it. Recycle the rest."
+"Ornn, Fire Below the Mountain",0,0,"Calm, Mind",0,Unknown,:—. Use only to play gear or use gear abilities.(Abilities that add resources can't be reacted to.)
+"Jax, Grandmaster at Arms",0,0,"Body, Calm",0,Unknown,",: Attach a detached Equipment you control to a unit you control.: Attach an attached Equipment you control to a unit you control."
+"Irelia, Blade Dancer",0,0,"Calm, Chaos",0,Unknown,"When you choose a friendly unit, you may exhaust me and payto ready it.
+When you conquer, you may payto ready me."
+"Azir, Emperor of the Sands",0,0,"Calm, Order",0,Unknown,"Your Sand Soldiers have.,: Play a 2Sand Soldier unit token to your base. Use only if you've played an Equipment this turn."
+"Ezreal, Prodigal Explorer",0,0,"Mind, Chaos",0,Unknown,:— Draw 1. Use only if you've chosen enemy units and/or gear twice this turn with spells or unit abilities.
+"Renata Glasc, Chem-Baroness",0,0,"Order, Mind",0,Unknown,"When you or an ally hold, you may exhaust me to play a Gold gear token exhausted.
+While your score is within 3 points of the Victory Score, your Goldan additional."
+"Sivir, Battle Mistress",0,0,"Body, Chaos",0,Unknown,"When you recycle a rune, you may exhaust me to play a Gold gear token exhausted.
+When one or more enemy units die, ready me."
+"Fiora, Grand Duelist",0,0,"Body, Order",0,Unknown,"When one of your units becomes, you may exhaust me to channel 1 rune exhausted.(A unit is Mighty while it has 5+.)"
+Mech,0,0,,3,Unknown,-
+Sand Soldier,0,0,,2,Unknown,-
+Gold,0,0,,0,Unknown,"Kill this,:–.(Abilities that add resources can't be reacted to.)"
